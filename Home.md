@@ -1,3 +1,9 @@
-Welcome to the Monster-Quest wiki!
+![Monster Quest Title Banner](https://raw.githubusercontent.com/EhWhoAmI/Monster-Quest/gh-pages/MonsterQuestTitle.jpg)
 
-Here is the documentary of the code, and a bit about game mechanics. But, details of the game can be found somewhere else, maybe on a wiki website, but only when it is finished.
+# **Welcome to the Monster-Quest wiki!**
+===================================
+
+This game is still in progress... Please wait a while.
+
+> It is estimated that this game will be finished in March.
+>> Me. [EhWhoAmI/Zyun](https://github.com/EhWhoAmI)
