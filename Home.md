@@ -9,3 +9,5 @@ This game is still in progress... Please wait a while.
 
 In the meantime, why not check out the code [here](https://github.com/EhWhoAmI/Monster-Quest)?
 
+Here's the splash screen!
+![Monster Quest Splash Screen](https://raw.githubusercontent.com/EhWhoAmI/Monster-Quest/master/resources/images/start/SplashScreen.png)
