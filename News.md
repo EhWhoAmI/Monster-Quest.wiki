@@ -1,4 +1,4 @@
-![Monster Quest Title Banner](https://raw.githubusercontent.com/EhWhoAmI/Monster-Quest/gh-pages/MonsterQuestTitle.jpg)
+![Monster Quest Title Banner](https://raw.githubusercontent.com/EhWhoAmI/Monster-Quest/gh-pages/assets/MonsterQuestTitle.jpg)
 # **News**
 
 Here is where all the release dates will be posted and things like that.
