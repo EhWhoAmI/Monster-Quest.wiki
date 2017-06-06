@@ -4,9 +4,6 @@
 
 This game is still in progress of making... Please wait a while.
 
-> It is estimated that this game will be finished in March.
->> Me. [EhWhoAmI/Zyun](https://github.com/EhWhoAmI)
-
 In the meantime, why not check out the code [here](https://github.com/EhWhoAmI/Monster-Quest)?
 
 Here's the splash screen!
